@@ -140,9 +140,9 @@ Contributions, suggestions, and feedback are always welcome!
 
 ## 📬 Contact
 
-- 📧 Email: your-email@example.com
-- 💼 LinkedIn: https://linkedin.com/in/your-profile
-- 🐙 GitHub: https://github.com/your-username
+- 📧 Email: sathya93452@gmail.com
+- 💼 LinkedIn:https://www.linkedin.com/in/sathya-r-5b3964316 
+- 🐙 GitHub: https://github.com/Sathya-off
 - 🌐 Portfolio: https://sathya-r-personal-po-mnex.bolt.host
 
 ---
